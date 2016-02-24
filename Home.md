@@ -12,15 +12,6 @@ $ pip install alitvb
 ```shell
 $ pip uninstall alitvb
 ```
-### 如果没有安装pip又不想重新安装python，可参考下面步骤
-* 下载[pip-7.1.2.tar.gz](https://pypi.python.org/packages/source/p/pip/pip-7.1.2.tar.gz#md5=3823d2343d9f3aaab21cf9c917710196)
-* 解压以后在该目录下命令行运行
-
-```shell
-$ python setup.py install
-```
-* 若提示setuptools错误的话先下载安装setuptools，安装方法一样，下载地址[setuptools-18.4.tar.gz](https://pypi.python.org/packages/source/s/setuptools/setuptools-18.4.tar.gz#md5=214c6c43bd7035e870c1beab402c48e7)
-
 # 使用
 ---
 ### 性能数据监控
